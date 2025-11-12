@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.16)
 project(TodoList C)
 set(CMAKE_C_STANDARD 99)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 
 # --- Add Raylib ---
 include(FetchContent)
